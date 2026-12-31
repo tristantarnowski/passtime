@@ -111,7 +111,7 @@ export class Satellite {
 
 
 export function fetchCelestrakTle(catalogNumber: number): Promise<string> {
-    const url = "https://celestrak.org/NORAD/elements/gp.php?CATNR=" + catalogNumber;
+    const url = "https://celestrak.org/NORAD/elements/gp.php?CATNR=" + catalogNumber + "&FORMAT=TLE";
 
     const req = new XMLHttpRequest();
 
